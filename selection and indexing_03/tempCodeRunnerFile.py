@@ -1,0 +1,1 @@
+dele_=dat_.drop("Designation",axis=1)#dele contains the data after deleted because the drop method is like that to change that the original dictionary then

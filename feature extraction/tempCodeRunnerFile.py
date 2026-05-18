@@ -1,0 +1,6 @@
+print(dis_)
+# print(df.shape)
+# print(df.columns)
+# print(type(df))
+# missing=df.isna().sum()
+# print(missing)
